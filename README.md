@@ -1,14 +1,71 @@
-# Astro CloudCannon Starter
+# Astro CloudCannon Visual Editing Labs
 
-A starting point for developers looking to build a website with Astro, using Bookshop components in CloudCannon.
+A hands-on tutorial repository for learning CloudCannon's visual editing capabilities with Astro.
 
-Create your own copy, and start creating your own components to use in the CloudCannon CMS. Build components using `.jsx` or `.astro` files.
+## 🎯 Two Ways to Use This Repository
 
-To try to cut down on setup time this starter template includes some commonly used [features](#features) in CloudCannon.
+### 1. **Learn Visual Editing** (New Tutorial! 🎉)
+Follow our comprehensive tutorial to progressively enhance this site with visual editing capabilities.
 
-This template is aimed at helping developers build sites quickly, rather than providing editors with a fully built editable site. If you are an editor looking for an already built template, have a look at [CloudCannon's templates page](https://cloudcannon.com/templates/).
+**Perfect for**: Developers learning CloudCannon, teams building editable sites, agencies creating client projects
 
-[See a demo version of this site](https://tiny-jackal.cloudvent.net/).
+👉 **[Start the Tutorial](./docs/tutorial/README.md)**
+
+### 2. **Use as a Starter Template**
+Fork this as a starting point for your own Astro + CloudCannon project with Bookshop components.
+
+**Perfect for**: Experienced developers, quick project setup
+
+👉 **[Quick Start Guide](#getting-started)**
+
+---
+
+## 📚 Visual Editing Tutorial
+
+Learn to create editable regions in CloudCannon through a progressive, hands-on tutorial.
+
+### What You'll Build
+
+Transform this static Astro site into a fully visual-editable experience where non-technical editors can:
+- ✏️ Edit text inline on the page
+- 🖼️ Swap images with drag-and-drop
+- 📚 Add, remove, and reorder content blocks
+- 🧩 Build pages with visual component blocks
+- 🎨 Manage global settings (colors, icons, etc.)
+
+### Tutorial Structure
+
+| Level | Topic | Time | Learn About |
+|-------|-------|------|-------------|
+| [0](./docs/tutorial/level-0-foundation.md) | Foundation | 15m | Setup & CloudCannon connection |
+| 1 | Text Editing | 30m | Inline text editing |
+| 2 | Image Editing | 30m | Image replacement |
+| 3 | Arrays | 45m | List management |
+| 4 | Components | 60m | Page building |
+| 5 | Advanced | 45m | Nested components |
+| 6 | Data Files | 45m | Global settings |
+| 7 | Mastery | 30m | Complete showcase |
+
+**Total Time**: ~4.5 hours (self-paced)
+
+### Quick Links
+
+- 📖 [Tutorial Home](./docs/tutorial/README.md) - Start here!
+- 🚀 [Quick Start Guide](./docs/QUICK-START.md) - Tutorial overview
+- 🗺️ [Implementation Roadmap](./docs/IMPLEMENTATION-ROADMAP.md) - For contributors
+- 📋 [Full Strategy](./docs/TUTORIAL-STRATEGY.md) - Complete details
+
+---
+
+## Getting Started
+
+### As a Learner
+
+**Start the tutorial**: Follow [Level 0: Foundation](./docs/tutorial/level-0-foundation.md)
+
+### As a Developer
+
+**Use as a template**:
 
 ## Getting Started
 
